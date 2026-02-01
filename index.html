@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TODO App</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <h1 class="title">TODO App</h1>
+      <p class="subtitle">タスクを管理して生産性を向上させましょう</p>
+    </header>
+
+    <!-- Input Form -->
+    <form id="todo-form" class="input-section">
+      <input
+        type="text"
+        id="todo-input"
+        placeholder="新しいTODOを追加..."
+        class="input-field"
+        autocomplete="off"
+      >
+      <button type="submit" class="add-button">
+        <svg class="add-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M12 5v14M5 12h14" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        追加
+      </button>
+    </form>
+
+    <!-- Empty State -->
+    <div id="empty-state" class="empty-state hidden">
+      <svg class="empty-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <p class="empty-text">まだTODOがありません</p>
+      <p class="empty-hint">上のフォームから最初のTODOを追加してください</p>
+    </div>
+
+    <!-- TODO List -->
+    <ul id="todo-list" class="todo-list" role="list">
+      <!-- TODO items will be rendered here -->
+    </ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
